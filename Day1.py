@@ -1,3 +1,8 @@
 name=input("Enter your name: ")
 age=int(input("Enter your age: "))
 college=input("Enter your college name: ")
+roll_no=int(input("Enter your roll number: "))
+print("Name:", name)
+print("Age:", age)
+print("College:", college)  
+print("Roll Number:", roll_no)
